@@ -1,7 +1,7 @@
 
 
 
-function Login({username} : any) {
+export default function Login({username} : any) {
     return (
         <div>
             <button className="btn-primary">Login, {username}!</button>
@@ -9,4 +9,4 @@ function Login({username} : any) {
     );
 }
 
-export default Login;
+// export default Login;

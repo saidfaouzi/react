@@ -12,15 +12,29 @@ function UserProfil({color}: any)
   );
 }
 
+interface FriendsProps{
+  id : number,
+  name : string,
+  isOnline : boolean
+}
+
+function Friends({id, name, isOnline} : FriendsProps)
+{
+  return (
+    <div> 
+      <div>id = {id}</div>
+      <div>name = {name}</div>
+      <div>isOnline = {isOnline ? "online" : "offline"}</div>
+    </div>
+  );
+}
 
 function App() {
 
   return (
     <div  className="App">
       <div>
-          <UserProfil color="color"/>
-          <Navbar />
-          <Login username="HAppy"/> 
+          <Friends id={1} name="faouzi" isOnline={false}/>
       </div>
     </div>
   );
