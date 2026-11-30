@@ -17,7 +17,7 @@ export default function Stat({name}: StatusUser): any
     <div>
           <h1>{name}</h1>
           <div>{isOnline ? "Online" : "Offline"}</div>
-          <button onClick={switched}>{isOnline ? "Go Offline" : "Go Online"}</button>
+          <button className="GO" onClick={switched}>{isOnline ? "Go Offline" : "Go Online"}</button>
           <h1>Current state</h1>
           <div>isOnline = {isOnline ? "true" : "false"}</div>
     </div>
