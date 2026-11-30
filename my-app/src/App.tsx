@@ -1,5 +1,7 @@
 import Login from './components/button.tsx'
 
+
+
 function Navbar()
 {
   return  <nav> navbar</nav>;
@@ -29,12 +31,56 @@ function Friends({id, name, isOnline} : FriendsProps)
   );
 }
 
+
+
+interface StatusUser{
+    name : string,
+}
+// function UserStatus({name, status} : StatusUser): any
+// {
+//     return (
+//         <div>
+//             <h1>{name}</h1>
+//             <div>{status ? "Online" : "Offline"}</div>
+//             <button onClick={switched}>Go Online</button>
+//         </div>
+//     );
+// }
+
+import { useState } from 'react';
+
+
+function Stat({name}: StatusUser): any
+{
+  const [org, setCount] = useState<boolean>(false);
+
+  function switched()
+  {
+    if(!org)
+      setCount(true);
+    else
+      setCount(false);
+  }
+
+
+
+  return (
+    <div>
+            <h1>{name}</h1>
+            <div>{org ? "Online" : "Offline"}</div>
+            <button onClick={switched}>{org ? "Go Offline" : "Go Online"}</button>
+    </div>
+  );
+}
+
 function App() {
 
   return (
-    <div  className="App">
+    <div >
       <div>
-          <Friends id={1} name="faouzi" isOnline={false}/>
+          {/* <Friends id={1} name="faouzi" isOnline={false}/> */}
+
+        <Stat name="faouzi"/>
       </div>
     </div>
   );
