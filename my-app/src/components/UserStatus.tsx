@@ -1,25 +1,30 @@
 import { useState } from 'react';
+import Boton from './button.tsx';
 
 interface StatusUser{
     name : string,
 }
 
-export default function Stat({name}: StatusUser): any
+export default function Stat({name}: StatusUser)
 {
   const [isOnline, setCount] = useState<boolean>(false);
 
   function switched()
   {
     setCount(!isOnline);
+
+
+    console.log(isOnline);
   }
 
   return (
     <div>
           <h1>{name}</h1>
           <div>{isOnline ? "Online" : "Offline"}</div>
-          <button className="GO" onClick={switched}>{isOnline ? "Go Offline" : "Go Online"}</button>
+          <Boton isOnline={isOnline} switched={switched} />
           <h1>Current state</h1>
           <div>isOnline = {isOnline ? "true" : "false"}</div>
     </div>
   );
 }
+

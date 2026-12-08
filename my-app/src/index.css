@@ -1,20 +1,23 @@
 @import "tailwindcss";
 
-
+.body{
+     background-color: black;
+     color: white;
+}
 
 .GO{
     background-color: brown;
 }
 
 .GO:hover{
-     background-color: rgb(165, 147, 42);
+     background-color: rgb(216, 208, 165);
      border-radius: 8px;
-     width: 100px;
-     height: 100px;
+     width: 90px;
+     height: 35px;
 }
 
 .GO:focus{
      background-color: rgb(165, 147, 42);
-     width: 100px;
-     height: 100px;
+     width: 80px;
+     height: 30px;
 }

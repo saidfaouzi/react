@@ -1,10 +1,13 @@
 
+interface args{
+    isOnline : boolean
+    switched : () => void
+}
 
-
-export default function Login({username} : any) {
+export default function Boton({isOnline, switched} : args) {
     return (
         <div>
-            <button className="btn-primary">Login, {username}!</button>
+            <button onClick={switched}>{isOnline ? "Go online" : "Go offline"}</button>
         </div>
     );
 }
